@@ -35,42 +35,6 @@ nav a:hover{color:var(--bk);}
 .btn-wpp-hero{display:inline-flex;align-items:center;gap:8px;background:var(--wpp);color:#fff;padding:14px 28px;border-radius:14px;font-weight:700;font-size:var(--t-sm);text-decoration:none;width:fit-content;}
 .btn-wpp-hero:hover{background:var(--wpp-hover);}
 
-/* NOVIDADES DA SEMANA (carrossel) */
-.nov{position:relative;background:var(--bk);color:#fff;overflow:hidden;}
-.nov-slides{display:grid;}
-.nov-slide{grid-area:1/1;display:flex;align-items:center;gap:3rem;padding:44px 8%;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility .6s;}
-.nov-slide.nov-on{opacity:1;visibility:visible;}
-.nov-img{flex:0 0 380px;height:300px;border-radius:20px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#1d1d1f;}
-.nov-img img{width:100%;height:100%;object-fit:cover;display:block;}
-.nov-info{flex:1;display:flex;flex-direction:column;gap:.9rem;min-width:0;}
-.nov-selo{align-self:flex-start;background:var(--y);color:var(--bk);font-size:var(--t-xs);font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;}
-.nov-titulo{font-size:var(--t-hero);font-weight:800;letter-spacing:-.02em;line-height:1.1;color:#fff;}
-.nov-nome{font-size:var(--t-base);font-weight:600;color:rgba(255,255,255,.7);}
-.nov-preco{font-size:1.8rem;font-weight:800;letter-spacing:-.03em;color:var(--y);}
-.nov-preco s{font-size:var(--t-base);font-weight:600;color:rgba(255,255,255,.5);margin-right:8px;}
-.nov-preco small{font-size:var(--t-sm);font-weight:600;color:rgba(255,255,255,.7);margin-right:6px;letter-spacing:0;}
-.nov-btn{display:inline-flex;align-items:center;gap:8px;background:var(--wpp);color:#fff;padding:14px 28px;border-radius:14px;font-weight:700;font-size:var(--t-sm);text-decoration:none;width:fit-content;}
-.nov-btn:hover{background:var(--wpp-hover);}
-.nov-arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:none;background:rgba(255,255,255,.14);color:#fff;font-size:1.3rem;font-weight:700;cursor:pointer;z-index:2;line-height:1;}
-.nov-arrow:hover{background:var(--y);color:var(--bk);}
-.nov-prev{left:14px;}.nov-next{right:14px;}
-.nov-dots{display:flex;justify-content:center;gap:8px;padding:0 0 18px;}
-.nov-dot{width:9px;height:9px;border-radius:50%;border:none;padding:0;background:rgba(255,255,255,.35);cursor:pointer;}
-.nov-dot.nov-on{background:var(--y);width:24px;border-radius:6px;}
-@media(max-width:768px){
-  .nov-slide{flex-direction:column;align-items:stretch;gap:1.1rem;padding:28px 20px 18px;}
-  .nov-img{flex:none;width:100%;height:220px;border-radius:14px;}
-  .nov-arrow{display:none;}
-  .nov-preco{font-size:1.5rem;}
-}
-@media(prefers-reduced-motion:reduce){.nov-slide{transition:none;}}
-@media print{
-  .nov-slide{display:none;transition:none;}
-  .nov-slide:first-child{display:flex;opacity:1;visibility:visible;padding:16px 5%;break-inside:avoid;page-break-inside:avoid;}
-  .nov-img{height:160px;flex-basis:240px;box-shadow:none;}
-  .nov-arrow,.nov-dots,.nov-btn{display:none !important;}
-}
-
 /* CAT-NAV SIDEBAR (desktop >= 900px) + CAT-LANDING (mobile < 900px) */
 .page-layout{display:flex;align-items:flex-start;max-width:1300px;margin:0 auto;padding:0 5%;}
 .cat-nav{width:190px;flex-shrink:0;position:sticky;top:130px;padding-right:12px;display:none;}
@@ -326,87 +290,13 @@ footer{background:var(--wh);padding:60px 5%;display:grid;grid-template-columns:r
   </nav>
 </header>
 
-<section class="nov" id="novBanner" aria-label="Novidades da semana">
-  <div class="nov-slides"><div class="nov-slide nov-on">
-  <div class="nov-img"><img src="https://jttohhkgxjzgceokwvhf.supabase.co/storage/v1/object/public/produtos/53a1b56a-6931-423e-9cb6-d49bfe2fa388/309ee5ad-44ff-4fcc-a375-53cbe56e2e7e-studio-1794577933818-2.jpg" alt="Porta Guardanapo de Madeira Teca Wine"></div>
-  <div class="nov-info">
-    <span class="nov-selo">Novidade da semana</span>
-    <div class="nov-titulo">Porta-guardanapo em Teca nobre personalizado a laser ✨</div>
-    <div class="nov-nome">Porta Guardanapo de Madeira Teca Wine</div>
-    <div class="nov-preco"><s>R$ 15,00</s>R$ 6,90</div>
-    <a class="nov-btn" href="https://wa.me/556696694241?text=Ol%C3%A1!%20Tenho%20interesse%20no%20produto%3A%20Porta%20Guardanapo%20de%20Madeira%20Teca%20Wine%20(cod.%2072)" target="_blank">💬 Quero este produto</a>
-  </div>
-</div>
-<div class="nov-slide">
-  <div class="nov-img"><img src="https://jttohhkgxjzgceokwvhf.supabase.co/storage/v1/object/public/produtos/53a1b56a-6931-423e-9cb6-d49bfe2fa388/d6b0dcb2-fd78-403d-be16-431de1b2e5ed-studio-1794576063140-1.jpg" alt="Saca-rolhas Sommelier de Duas Etapas"></div>
-  <div class="nov-info">
-    <span class="nov-selo">Novidade da semana</span>
-    <div class="nov-titulo">Extração suave sem esforço com gravação a laser grátis</div>
-    <div class="nov-nome">Saca-rolhas Sommelier de Duas Etapas</div>
-    <div class="nov-preco"><s>R$ 25,00</s>R$ 19,90</div>
-    <a class="nov-btn" href="https://wa.me/556696694241?text=Ol%C3%A1!%20Tenho%20interesse%20no%20produto%3A%20Saca-rolhas%20Sommelier%20de%20Duas%20Etapas%20(cod.%2094114)" target="_blank">💬 Quero este produto</a>
-  </div>
-</div>
-<div class="nov-slide">
-  <div class="nov-img"><img src="https://jttohhkgxjzgceokwvhf.supabase.co/storage/v1/object/public/produtos/53a1b56a-6931-423e-9cb6-d49bfe2fa388/a808f100-8da9-47a4-9ca5-01275fba1181-2-1794574408722.jpg" alt="Facas de Queijo + Toquinho com imã"></div>
-  <div class="nov-info">
-    <span class="nov-selo">Novidade da semana</span>
-    <div class="nov-titulo">Kit queijo 4 utensílios em suporte de madeira com imãs 🧀</div>
-    <div class="nov-nome">Facas de Queijo + Toquinho com imã</div>
-    <div class="nov-preco"><s>R$ 83,90</s>R$ 59,90</div>
-    <a class="nov-btn" href="https://wa.me/556696694241?text=Ol%C3%A1!%20Tenho%20interesse%20no%20produto%3A%20Facas%20de%20Queijo%20%2B%20Toquinho%20com%20im%C3%A3%20(cod.%204396)" target="_blank">💬 Quero este produto</a>
-  </div>
-</div>
-<div class="nov-slide">
-  <div class="nov-img"><img src="https://jttohhkgxjzgceokwvhf.supabase.co/storage/v1/object/public/produtos/53a1b56a-6931-423e-9cb6-d49bfe2fa388/1794513408960-0-1794513408960.jpg" alt="Multi Tool NDURE 5 em 1 - Coleman"></div>
-  <div class="nov-info">
-    <span class="nov-selo">Novidade da semana</span>
-    <div class="nov-titulo">Multi Tool Coleman 5 em 1 com cabo em paracord e bainha</div>
-    <div class="nov-nome">Multi Tool NDURE 5 em 1 - Coleman</div>
-    <div class="nov-preco"><s>R$ 40,90</s>R$ 25,90</div>
-    <a class="nov-btn" href="https://wa.me/556696694241?text=Ol%C3%A1!%20Tenho%20interesse%20no%20produto%3A%20Multi%20Tool%20NDURE%205%20em%201%20-%20Coleman%20(cod.%201102)" target="_blank">💬 Quero este produto</a>
-  </div>
-</div>
-<div class="nov-slide">
-  <div class="nov-img"><img src="https://jttohhkgxjzgceokwvhf.supabase.co/storage/v1/object/public/produtos/53a1b56a-6931-423e-9cb6-d49bfe2fa388/ce686c80-fb09-4549-b611-8b8a5cadeb75-studio-1794509832406-2.jpg" alt="Mini Faca Artesanal com Bainha de Couro"></div>
-  <div class="nov-info">
-    <span class="nov-selo">Novidade da semana</span>
-    <div class="nov-titulo">Mini faca artesanal martelada com bainha em couro legítimo</div>
-    <div class="nov-nome">Mini Faca Artesanal com Bainha de Couro</div>
-    <div class="nov-preco"><s>R$ 125,90</s>R$ 91,00</div>
-    <a class="nov-btn" href="https://wa.me/556696694241?text=Ol%C3%A1!%20Tenho%20interesse%20no%20produto%3A%20Mini%20Faca%20Artesanal%20com%20Bainha%20de%20Couro%20(cod.%20531)" target="_blank">💬 Quero este produto</a>
-  </div>
-</div>
-<div class="nov-slide">
-  <div class="nov-img"><img src="https://jttohhkgxjzgceokwvhf.supabase.co/storage/v1/object/public/produtos/53a1b56a-6931-423e-9cb6-d49bfe2fa388/COP-0010-0-1794496143689.jpg" alt="Copo Grande Térmico Inox 820ML"></div>
-  <div class="nov-info">
-    <span class="nov-selo">Novidade da semana</span>
-    <div class="nov-titulo">Copo Térmico Inox 820ml: ganhe personalização a laser! ✨</div>
-    <div class="nov-nome">Copo Grande Térmico Inox 820ML</div>
-    <div class="nov-preco"><s>R$ 85,90</s>R$ 62,90</div>
-    <a class="nov-btn" href="https://wa.me/556696694241?text=Ol%C3%A1!%20Tenho%20interesse%20no%20produto%3A%20Copo%20Grande%20T%C3%A9rmico%20Inox%20820ML%20(cod.%20COP-0011)" target="_blank">💬 Quero este produto</a>
-  </div>
-</div></div>
-  <button class="nov-arrow nov-prev" type="button" aria-label="Anterior" onclick="novStep(-1)">‹</button>
-  <button class="nov-arrow nov-next" type="button" aria-label="Próximo" onclick="novStep(1)">›</button>
-  <div class="nov-dots"><button class="nov-dot nov-on" type="button" aria-label="Slide 1" onclick="novGo(0)"></button><button class="nov-dot" type="button" aria-label="Slide 2" onclick="novGo(1)"></button><button class="nov-dot" type="button" aria-label="Slide 3" onclick="novGo(2)"></button><button class="nov-dot" type="button" aria-label="Slide 4" onclick="novGo(3)"></button><button class="nov-dot" type="button" aria-label="Slide 5" onclick="novGo(4)"></button><button class="nov-dot" type="button" aria-label="Slide 6" onclick="novGo(5)"></button></div>
-</section>
-<script>(function(){
-var root=document.getElementById("novBanner");if(!root)return;
-var slides=root.querySelectorAll(".nov-slide"),dots=root.querySelectorAll(".nov-dot"),n=slides.length,i=0,timer=null;
-var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function go(k){i=(k+n)%n;for(var j=0;j<n;j++){slides[j].classList.toggle("nov-on",j===i);if(dots[j])dots[j].classList.toggle("nov-on",j===i);}}
-function play(){stop();if(n<2||reduce)return;timer=setInterval(function(){go(i+1);},4000);}
-function stop(){if(timer){clearInterval(timer);timer=null;}}
-window.novGo=function(k){go(k);play();};
-window.novStep=function(d){go(i+d);play();};
-root.addEventListener("mouseenter",stop);root.addEventListener("mouseleave",play);
-var x0=null;
-root.addEventListener("touchstart",function(e){x0=e.touches[0].clientX;stop();},{passive:true});
-root.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));play();},{passive:true});
-go(0);play();
-})();</script>
 
+<div class="hero">
+  <div>
+    <div class="hero-title">Inovação Entalhe<br><em>Produtos com identidade.</em></div>
+    <div class="hero-count">311 produtos disponíveis</div>
+  </div>
+</div>
 
 
 <!-- SEARCH BAR (shared) -->
