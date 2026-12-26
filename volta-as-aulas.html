@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Etiquetas escolares personalizadas | Inovação Entalhe | Primavera do Leste</title>
-<meta name="description" content="Etiquetas escolares com o nome do seu filho. Até 27 etiquetas DTF por cartela, para caderno, estojo, lápis e garrafa. Peça pelo WhatsApp em Primavera do Leste.">
+<meta name="description" content="Etiquetas escolares com o nome do seu filho e o tema que ele escolher. Até 27 etiquetas DTF por cartela, grandes e pequenas, para caderno, estojo, lápis e garrafa. Peça pelo WhatsApp em Primavera do Leste.">
 <link rel="canonical" href="https://catalogo.inovacaoentalhe.com/volta-as-aulas">
 <meta property="og:title" content="Etiquetas escolares com o nome do seu filho | Inovação Entalhe">
 <meta property="og:description" content="Até 27 etiquetas DTF por cartela. Escolha o tema e peça pelo WhatsApp.">
@@ -50,24 +50,28 @@ figure{margin:0}
 .cartela{background:var(--branco);border:3px solid var(--tinta);border-radius:26px;padding:18px;box-shadow:6px 6px 0 var(--tinta);position:relative}
 .cartela label{display:block;font-weight:800;margin-bottom:6px}
 .campo input{width:100%;font:inherit;font-weight:800;font-size:1.1rem;color:var(--tinta);border:2.5px solid var(--tinta);border-radius:14px;padding:10px 14px;background:#fffdf3}
-.temas{display:flex;gap:8px;margin:12px 0 14px;flex-wrap:wrap}
-.temas button{font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;border:2.5px solid var(--tinta);border-radius:999px;padding:6px 14px 6px 8px;background:var(--branco);color:var(--tinta);display:inline-flex;align-items:center;gap:6px}
-.temas button[aria-pressed="true"][data-tema="astronauta"]{background:var(--ceu);color:#fff}
-.temas button[aria-pressed="true"][data-tema="unicornio"]{background:var(--chiclete);color:#fff}
-.temas svg{width:24px;height:24px}
-.folha{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px;border-radius:16px;background:repeating-linear-gradient(45deg,#f2f4f8 0 10px,#e9edf4 10px 20px)}
-.etq{--c:var(--ceu);--c2:#9cc0ff;background:var(--branco);border:2.5px solid var(--c);border-radius:12px;min-height:50px;padding:6px 8px;display:flex;align-items:center;justify-content:center;gap:6px;overflow:hidden;box-shadow:0 3px 0 var(--c2)}
-.etq.grande{grid-column:span 3;min-height:76px;padding:8px 14px;gap:12px;justify-content:flex-start}
-.etq.media{grid-column:span 2;justify-content:flex-start}
-.etq svg{flex:0 0 auto;width:28px;height:28px}
-.etq.grande svg{width:48px;height:48px}
-.etq span{font-family:'Baloo 2',cursive;font-weight:800;color:var(--c);font-size:.95rem;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.etq.grande span{font-size:1.75rem}
-.etq.media span{font-size:1.15rem}
-.folha[data-tema="unicornio"] .etq{--c:#E2307F;--c2:#ffc2dc}
+.temas-tit{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;margin:14px 0 6px}
+.temas-tit small{font-weight:700;font-size:.8rem;opacity:.7}
+.temas{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:14px}
+.temas button{font:inherit;font-weight:800;font-size:.72rem;line-height:1.1;cursor:pointer;border:2.5px solid var(--tinta);border-radius:14px;padding:6px 2px 5px;background:var(--branco);color:var(--tinta);display:flex;flex-direction:column;align-items:center;gap:3px;transition:transform .12s}
+.temas button[aria-pressed="true"]{background:var(--tc);color:#fff;transform:translateY(-2px);box-shadow:0 3px 0 var(--tinta)}
+.temas svg{width:30px;height:30px}
+.folha{--c:#2F6BE0;--c2:#9cc0ff;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-flow:dense;gap:5px;padding:10px;border-radius:16px;background:repeating-linear-gradient(45deg,#f2f4f8 0 10px,#e9edf4 10px 20px)}
+.etq{background:var(--branco);border:2px solid var(--c);border-radius:9px;min-height:30px;padding:3px 4px;display:flex;align-items:center;justify-content:center;gap:4px;overflow:hidden;box-shadow:0 2px 0 var(--c2);min-width:0}
+.etq.g{grid-column:span 3;min-height:64px;padding:6px 8px;gap:8px;justify-content:flex-start;border-width:2.5px;border-radius:12px}
+.etq.g.full{grid-column:span 6;min-height:70px}
+.etq.m{grid-column:span 2;min-height:40px;justify-content:flex-start}
+.etq svg{flex:0 0 auto;width:20px;height:20px}
+.etq.g svg{width:44px;height:44px}
+.etq.g.full svg{width:50px;height:50px}
+.etq span{font-family:'Baloo 2',cursive;font-weight:800;color:var(--c);font-size:.58rem;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.etq.m span{font-size:.8rem}
+.etq.g span{font-size:1.15rem}
+.etq.g.full span{font-size:1.6rem}
 .pop .etq{animation:pop .38s cubic-bezier(.3,1.6,.5,1) both}
-.pop .etq:nth-child(2){animation-delay:.04s}.pop .etq:nth-child(3){animation-delay:.08s}.pop .etq:nth-child(4){animation-delay:.12s}.pop .etq:nth-child(5){animation-delay:.16s}.pop .etq:nth-child(6){animation-delay:.2s}
 @keyframes pop{0%{transform:scale(.8) rotate(-3deg)}100%{transform:scale(1) rotate(0)}}
+.legenda{display:flex;gap:12px;flex-wrap:wrap;font-size:.8rem;font-weight:800;margin-top:8px}
+.legenda b{display:inline-block;background:var(--lapis);border:2px solid var(--tinta);border-radius:999px;padding:0 8px;margin-right:3px}
 .nota{font-size:.85rem;font-weight:700;opacity:.75;margin-top:10px}
 
 .zap{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:14px;background:var(--zap);color:#fff;text-decoration:none;font-family:'Baloo 2',cursive;font-weight:800;font-size:1.25rem;line-height:1.2;border:3px solid var(--tinta);border-radius:18px;padding:12px 18px;box-shadow:4px 4px 0 var(--tinta);transition:transform .12s,box-shadow .12s}
@@ -164,6 +168,59 @@ footer p+p{margin-top:4px}
     <symbol id="i-zap" viewBox="0 0 32 32">
       <path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/>
     </symbol>
+    <symbol id="i-dino" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#E3F6DA"/>
+      <path d="M8 34c2-8 8-12 15-12 4 0 6-3 8-7 2-3 6-3 8 0 1 2 0 4-2 5l-3 1c0 5-1 9-4 12l2 5h-4l-2-4h-6l-1 4h-4l1-5c-3 0-6 1-8 1z" fill="#3FB34F" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M15 23l2-5 3 4M21 21l3-5 2 5" fill="#FFC72C" stroke="#1D2B53" stroke-width="1.2" stroke-linejoin="round"/>
+      <circle cx="35" cy="15" r="1.4" fill="#1D2B53"/>
+    </symbol>
+    <symbol id="i-carro" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#FFE3E0"/>
+      <path d="M6 30v-4l6-1 6-6h10l6 5 8 1 1 5z" fill="#E8342E" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M19 20h5v5h-9zM26 20h2l4 5h-6z" fill="#BFE3FF" stroke="#1D2B53" stroke-width="1"/>
+      <circle cx="14" cy="31" r="4" fill="#1D2B53"/><circle cx="35" cy="31" r="4" fill="#1D2B53"/>
+      <circle cx="14" cy="31" r="1.5" fill="#fff"/><circle cx="35" cy="31" r="1.5" fill="#fff"/>
+      <path d="M2 20h7M1 24h6M3 16h5" stroke="#1D2B53" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-aviao" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#E0F4FF"/>
+      <path d="M40 10c-2-2-5 0-7 2L11 31l-4-1-2 2 6 3 3 6 2-2-1-4 19-22c2-2 4-5 2-7z" fill="#fff" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M27 17L12 13l-3 3 13 7zM31 21l4 15-3 3-7-13z" fill="#2FA8E0" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-kpop" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#F0E6FF"/>
+      <circle cx="20" cy="18" r="7" fill="#8B5CF6" stroke="#1D2B53" stroke-width="1.5"/>
+      <path d="M16 15l8 6M14 19l9 4" stroke="#C4B5FD" stroke-width="1.2"/>
+      <path d="M17 24l-6 14 3 2 9-12z" fill="#1D2B53"/>
+      <path d="M35 14c1.5-2.5 5-1.5 4.5 1.5-.3 2-4.5 5-4.5 5s-4.2-3-4.5-5c-.5-3 3-4 4.5-1.5z" fill="#FF5FA2"/>
+      <path d="M34 30l1.2 2.8 3 .3-2.3 2 .7 3-2.6-1.6-2.6 1.6.7-3-2.3-2 3-.3z" fill="#FFC72C"/>
+    </symbol>
+    <symbol id="i-bola" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#E3F6DA"/>
+      <circle cx="24" cy="24" r="15" fill="#fff" stroke="#1D2B53" stroke-width="2"/>
+      <path d="M24 17l6 4.4-2.3 7h-7.4l-2.3-7z" fill="#1D2B53"/>
+      <path d="M24 17V9.5M30 21.4l7-2.3M27.7 28.4l4.3 6M20.3 28.4l-4.3 6M18 21.4l-7-2.3" stroke="#1D2B53" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-game" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#E2E8F7"/>
+      <path d="M14 17h20c5 0 8 5 8 11 0 5-3 7-5 7s-4-4-7-4H18c-3 0-5 4-7 4s-5-2-5-7c0-6 3-11 8-11z" fill="#334A8C" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M15 21v7M11.5 24.5h7" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="32" cy="22.5" r="1.9" fill="#FFC72C"/><circle cx="36" cy="26" r="1.9" fill="#FF5FA2"/><circle cx="28.5" cy="26" r="1.9" fill="#3FB34F"/><circle cx="32" cy="29.5" r="1.9" fill="#2FA8E0"/>
+    </symbol>
+    <symbol id="i-peixe" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#DDF5F7"/>
+      <path d="M8 24c5-9 17-11 25-3l7-5-2 8 2 8-7-5c-8 8-20 6-25-3z" fill="#FF8A3D" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M18 17c2 3 2 11 0 14M24 16c2 4 2 12 0 16" stroke="#fff" stroke-width="2.2" fill="none"/>
+      <circle cx="13" cy="22" r="1.6" fill="#1D2B53"/>
+      <circle cx="36" cy="11" r="2" fill="none" stroke="#2FA8E0" stroke-width="1.3"/><circle cx="40" cy="7" r="1.3" fill="none" stroke="#2FA8E0" stroke-width="1.2"/>
+    </symbol>
+    <symbol id="i-borboleta" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="#FFF3D6"/>
+      <path d="M24 22C20 12 8 9 8 17c0 5 6 7 14 6zM24 22c4-10 16-13 16-5 0 5-6 7-14 6z" fill="#FF5FA2" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M23 25c-6 0-11 4-9 8 2 3 7 0 9-6zM25 25c6 0 11 4 9 8-2 3-7 0-9-6z" fill="#FFC72C" stroke="#1D2B53" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M24 15v18" stroke="#1D2B53" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M24 15l-3-5M24 15l3-5" stroke="#1D2B53" stroke-width="1.2" stroke-linecap="round"/>
+    </symbol>
   </defs>
 </svg>
 
@@ -182,7 +239,7 @@ footer p+p{margin-top:4px}
         <span class="fita" aria-hidden="true"></span>
         <h1>Etiquetas com o nome do seu filho</h1>
       </div>
-      <p class="sub">Para caderno, estojo, lápis, lancheira e garrafa. Até 27 etiquetas por cartela, impressas em DTF aqui em Primavera do Leste.</p>
+      <p class="sub">Até 27 etiquetas por cartela: algumas grandes para caderno e garrafa e várias pequenas para lápis e canetas. Você escolhe o tema que seu filho mais gosta. Impressas em DTF aqui em Primavera do Leste.</p>
     </div>
 
     <div class="cartela">
@@ -193,21 +250,13 @@ footer p+p{margin-top:4px}
         <path d="M130 8l26 12-26 12z" fill="#F4D7A8" stroke="#1D2B53" stroke-width="3" stroke-linejoin="round"/>
         <path d="M148 16l8 4-8 4z" fill="#1D2B53"/>
       </svg>
-      <label for="nome">Veja como fica com o nome</label>
+      <label for="nome">Digite o nome e veja a cartela</label>
       <div class="campo"><input id="nome" type="text" maxlength="22" placeholder="Digite o nome" autocomplete="off" value="Luiz Felipe"></div>
-      <div class="temas" role="group" aria-label="Tema">
-        <button type="button" data-tema="astronauta" aria-pressed="true"><svg aria-hidden="true"><use href="#i-foguete"/></svg>Astronauta</button>
-        <button type="button" data-tema="unicornio" aria-pressed="false"><svg aria-hidden="true"><use href="#i-unicornio"/></svg>Unicórnio</button>
-      </div>
-      <div class="folha" id="folha" data-tema="astronauta">
-        <div class="etq grande"><svg aria-hidden="true"><use href="#i-foguete"/></svg><span class="n">Luiz Felipe</span></div>
-        <div class="etq media"><svg aria-hidden="true"><use href="#i-foguete"/></svg><span class="n">Luiz Felipe</span></div>
-        <div class="etq"><svg aria-hidden="true"><use href="#i-foguete"/></svg></div>
-        <div class="etq"><span class="n">Luiz Felipe</span></div>
-        <div class="etq"><span class="n">Luiz Felipe</span></div>
-        <div class="etq"><span class="n">Luiz Felipe</span></div>
-      </div>
-      <p class="nota">Prévia para você imaginar. A arte de verdade segue os modelos abaixo.</p>
+      <div class="temas-tit" id="temas-tit">Escolha o tema <small>10 temas e mais no WhatsApp</small></div>
+      <div class="temas" id="temas" role="group" aria-labelledby="temas-tit"></div>
+      <div class="folha" id="folha" aria-label="Prévia da cartela com 27 etiquetas"></div>
+      <div class="legenda"><span><b>3</b>grandes</span><span><b>6</b>médias</span><span><b>18</b>pequenas</span></div>
+      <p class="nota">Prévia para você imaginar. A arte final do tema escolhido é feita pela nossa equipe, como nos exemplos abaixo.</p>
       <a class="zap js-zap" href="https://wa.me/5566996694241" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Pedir no WhatsApp</a>
     </div>
   </div>
@@ -215,8 +264,8 @@ footer p+p{margin-top:4px}
 
 <section>
   <div class="wrap">
-    <h2>Os temas</h2>
-    <p class="lead">É assim que as etiquetas ficam na garrafa, na cartela e no material. Tem outros temas: pergunte no WhatsApp.</p>
+    <h2>Exemplos de cartela pronta</h2>
+    <p class="lead">É assim que as etiquetas ficam na garrafa, na cartela e no material. O seu pedido sai com o tema que você escolher: dinossauro, carros, futebol, K-pop, games e muitos outros.</p>
     <div class="artes">
       <figure class="polaroid">
         <img src="images/volta-as-aulas/etiquetas-escolares-astronauta.jpg" alt="Etiquetas escolares tema Astronauta com o nome Luiz Felipe na garrafa, na cartela e nos lápis" width="787" height="1400" loading="lazy">
@@ -249,8 +298,8 @@ footer p+p{margin-top:4px}
     <h2>Como pedir</h2>
     <p class="lead">Tudo pelo WhatsApp, sem cadastro.</p>
     <ol class="passos">
-      <li><b>Chame no WhatsApp</b>Toque em "Pedir no WhatsApp". A mensagem já vai com o nome e o tema que você escolheu.</li>
-      <li><b>Confirme o pedido</b>A gente confere com você o nome, o tema e a quantidade.</li>
+      <li><b>Chame no WhatsApp</b>Toque em "Pedir no WhatsApp". A mensagem já vai com o nome e o tema que você escolheu na prévia.</li>
+      <li><b>Confirme o pedido</b>A gente confere com você o nome e o tema. Se o tema que seu filho gosta não estiver na lista, é só falar.</li>
       <li><b>Receba as etiquetas</b>Combinamos o pagamento e a entrega em Primavera do Leste.</li>
     </ol>
   </div>
@@ -281,29 +330,49 @@ footer p+p{margin-top:4px}
 
 <script>
 (function(){
-  var nome=document.getElementById('nome'),folha=document.getElementById('folha');
-  var botoes=document.querySelectorAll('.temas button'),zaps=document.querySelectorAll('.js-zap');
-  var tema='astronauta',nomes={astronauta:'Astronauta',unicornio:'Unicórnio'},icone={astronauta:'#i-foguete',unicornio:'#i-unicornio'};
-  function atual(){return (nome.value||'').trim();}
+  var TEMAS=[
+    {id:'astronauta',nome:'Astronauta',i:'#i-foguete',c:'#2F6BE0',c2:'#9cc0ff'},
+    {id:'unicornio',nome:'Unicórnio',i:'#i-unicornio',c:'#E2307F',c2:'#ffc2dc'},
+    {id:'dinossauro',nome:'Dinossauro',i:'#i-dino',c:'#2E8B3E',c2:'#b8e6b0'},
+    {id:'carros',nome:'Carros velozes',i:'#i-carro',c:'#D62E28',c2:'#ffbcb7'},
+    {id:'aviao',nome:'Avião',i:'#i-aviao',c:'#1C88C4',c2:'#a9dcf6'},
+    {id:'kpop',nome:'K-pop',i:'#i-kpop',c:'#7C4DE8',c2:'#d3c3ff'},
+    {id:'futebol',nome:'Futebol',i:'#i-bola',c:'#1F7A3A',c2:'#b4e3bf'},
+    {id:'games',nome:'Games',i:'#i-game',c:'#334A8C',c2:'#b9c6e8'},
+    {id:'fundo-do-mar',nome:'Fundo do mar',i:'#i-peixe',c:'#0E8A97',c2:'#a6e3ea'},
+    {id:'borboletas',nome:'Borboletas',i:'#i-borboleta',c:'#C8317A',c2:'#ffd27a'}
+  ];
+  /* 3 grandes + 6 médias + 18 pequenas = 27 */
+  var MAPA=['g full','g','g','m','m','m','p','p','p','p','p','p','m','m','m','p','p','p','p','p','p','p','p','p','p','p','p'];
+  var nome=document.getElementById('nome'),folha=document.getElementById('folha'),grade=document.getElementById('temas'),zaps=document.querySelectorAll('.js-zap');
+  var atual=TEMAS[0];
+  function svg(id){return '<svg aria-hidden="true"><use href="'+id+'"/></svg>';}
+  TEMAS.forEach(function(t,k){
+    var b=document.createElement('button');b.type='button';b.dataset.tema=t.id;b.style.setProperty('--tc',t.c);
+    b.setAttribute('aria-pressed',k===0?'true':'false');b.innerHTML=svg(t.i)+'<span>'+t.nome+'</span>';
+    b.addEventListener('click',function(){atual=t;grade.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});desenhar(true);});
+    grade.appendChild(b);
+  });
+  folha.innerHTML=MAPA.map(function(tipo,k){
+    var comIcone=(tipo!=='p')||(k%3===0);
+    return '<div class="etq '+(tipo==='p'?'':tipo)+'">'+(comIcone?svg(atual.i):'')+'<span class="n"></span></div>';
+  }).join('');
+  function valor(){return (nome.value||'').trim();}
   function link(){
-    var n=atual(),msg='Olá! Vim pela página de volta às aulas e quero etiquetas escolares. Tema: '+nomes[tema]+'.';
+    var n=valor(),msg='Olá! Vim pela página de volta às aulas e quero etiquetas escolares. Tema: '+atual.nome+'.';
     if(n) msg+=' Nome: '+n+'.';
     var url='https://wa.me/5566996694241?text='+encodeURIComponent(msg);
     zaps.forEach(function(a){a.href=url;});
   }
   function desenhar(animar){
-    var n=atual()||'Seu nome';
+    var n=valor()||'Seu nome';
     folha.querySelectorAll('.n').forEach(function(s){s.textContent=n;});
-    folha.querySelectorAll('use').forEach(function(u){u.setAttribute('href',icone[tema]);});
-    folha.dataset.tema=tema;
+    folha.querySelectorAll('use').forEach(function(u){u.setAttribute('href',atual.i);});
+    folha.style.setProperty('--c',atual.c);folha.style.setProperty('--c2',atual.c2);
     if(animar){folha.classList.remove('pop');void folha.offsetWidth;folha.classList.add('pop');}
     link();
   }
   nome.addEventListener('input',function(){desenhar(false);});
-  nome.addEventListener('change',function(){desenhar(true);});
-  botoes.forEach(function(b){b.addEventListener('click',function(){
-    tema=b.dataset.tema;botoes.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});desenhar(true);
-  });});
   desenhar(false);
 })();
 </script>
